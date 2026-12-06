@@ -5,19 +5,19 @@ class SyncBench < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sync-bench/sync-bench/releases/download/v0.1.1/sync-bench-v0.1.1-macos-universal.tar.gz"
-      sha256 "d792947179b534ef9ce4649d4cf2aa97b250936f7c7f45c6a7195ab3a6116998"
+      url "https://github.com/sync-bench/sync-bench/releases/download/v0.1.2/sync-bench-v0.1.2-macos-universal.tar.gz"
+      sha256 "3a36b014fc502a30d6ddfdb023a1859d974f6a192720c3e10e5511b22cc85ea4"
     end
     on_intel do
-      url "https://github.com/sync-bench/sync-bench/releases/download/v0.1.1/sync-bench-v0.1.1-macos-universal.tar.gz"
-      sha256 "d792947179b534ef9ce4649d4cf2aa97b250936f7c7f45c6a7195ab3a6116998"
+      url "https://github.com/sync-bench/sync-bench/releases/download/v0.1.2/sync-bench-v0.1.2-macos-universal.tar.gz"
+      sha256 "3a36b014fc502a30d6ddfdb023a1859d974f6a192720c3e10e5511b22cc85ea4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/sync-bench/sync-bench/releases/download/v0.1.1/sync-bench-v0.1.1-linux-x86_64.tar.gz"
-      sha256 "cbe7f6e4aa0e520af2b11d2f646a83862cefe64c490c27f8e155aa78bd2854b3"
+      url "https://github.com/sync-bench/sync-bench/releases/download/v0.1.2/sync-bench-v0.1.2-linux-x86_64.tar.gz"
+      sha256 "cb75927841e6bb342fc37672926e1bc3d3e6dad4544da7f656b7a211635e1375"
     end
   end
 
